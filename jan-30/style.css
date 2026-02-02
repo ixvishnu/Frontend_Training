@@ -10,7 +10,6 @@ body {
   color: #111;
 }
 
-/* HEADER */
 .header {
   display: flex;
   justify-content: space-between;
@@ -29,7 +28,6 @@ body {
   gap: 30px;
 }
 
-/* HERO */
 .hero {
   display: flex;
   flex-wrap: wrap;
@@ -69,7 +67,6 @@ body {
   inset: 0;
 }
 
-/* CONTENT */
 .content {
   background: #fff;
   padding: 50px 5%;
@@ -81,7 +78,6 @@ body {
   line-height: 1.6;
 }
 
-/* SUPPORTED */
 .supported,
 .partners {
   background: #fff;
@@ -101,7 +97,6 @@ body {
   height: 45px;
 }
 
-/* PARTNERS GRID */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
